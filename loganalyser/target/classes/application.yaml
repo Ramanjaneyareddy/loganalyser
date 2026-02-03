@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: loganalyser
+  ai:
+    openai:
+      base-url: http://127.0.0.1:1234
+      api-key: not-used
+      chat:
+        options:
+          model: openai/gpt-oss-20b
