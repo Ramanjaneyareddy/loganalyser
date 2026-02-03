@@ -5,7 +5,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.springframework.ai.ollama.OllamaChatModel;
+import org.springframework.ai.chat.model.ChatModel;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.anyString;
@@ -16,7 +16,7 @@ import static org.mockito.Mockito.when;
 class LogAnalysisServiceTest {
 
     @Mock
-    private OllamaChatModel chatModel;
+    private ChatModel chatModel;
 
     @InjectMocks
     private LogAnalysisService logAnalysisService;

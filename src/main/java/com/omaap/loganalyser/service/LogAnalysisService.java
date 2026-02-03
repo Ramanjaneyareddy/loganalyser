@@ -1,15 +1,15 @@
 package com.omaap.loganalyser.service;
 
-import org.springframework.ai.ollama.OllamaChatModel;
+import org.springframework.ai.chat.model.ChatModel;
 import org.springframework.stereotype.Service;
 
 @Service
 public class LogAnalysisService {
 
-    private final OllamaChatModel chatModel;
+    private final ChatModel chatModel;
 
     // The starter automatically creates this bean from your yaml settings
-    public LogAnalysisService(OllamaChatModel chatModel) {
+    public LogAnalysisService(ChatModel chatModel) {
         this.chatModel = chatModel;
     }
 
