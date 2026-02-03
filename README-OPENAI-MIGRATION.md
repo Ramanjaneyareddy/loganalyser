@@ -23,7 +23,7 @@ spring:
       api-key: not-used
       chat:
         options:
-          model: gpt-oss-20b
+          model: openai/gpt-oss-20b
 ```
 
 ### 3. Service Layer
